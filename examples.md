@@ -1,7 +1,7 @@
 This is the place to come for more-than-API-docs.  Check out the various sections to help with common tasks - and open an issue to share an example that isn't listed.
 
-[Additional connection requirements](#additional-connection-requirements)
-[Need functionality that isn't supported](#need-functionality-that-isnt-supported)
+* [Additional connection requirements](#additional-connection-requirements)
+* [Need functionality that isn't supported](#need-functionality-that-isnt-supported)
 
 ## Additional Connection Requirements
 
