@@ -1,5 +1,8 @@
 This is the place to come for more-than-API-docs.  Check out the various sections to help with common tasks - and open an issue to share an example that isn't listed.
 
+[Additional connection requirements](#additional-connection-requirements)
+[Need functionality that isn't supported](#need-functionality-that-isnt-supported)
+
 ## Additional Connection Requirements
 
 If you need any additional configuration of the HTTP connection, then you can supply a `"client"` element to the constructor's array argument, and pass any `\GuzzleHttp\ClientInterface` object to that.  Check the [documentation of Guzzle Request Options](http://docs.guzzlephp.org/en/stable/request-options.html) as all of these can also be passed in the constructor of the `\GuzzleHttp\Client`.
