@@ -7,7 +7,7 @@ Here on the wiki you will find a selection of [[examples]] and other resources. 
 Install the project with [Composer](https://getcomposer.org/):
 
 ```
-composer require ibm-watson-data-lab/php-couchdb:~0.1@beta
+composer require ibm-watson-data-lab/php-couchdb
 ```
 
 A very simple tour of things you can do with this library:
