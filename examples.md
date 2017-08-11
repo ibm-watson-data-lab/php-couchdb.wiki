@@ -1,7 +1,34 @@
-This is the place to come for more-than-API-docs.  Check out the various sections to help with common tasks - and open an issue to share an example that isn't listed.
+This is the place to come for more-than-API-docs.  Check out the various sections to help with common tasks - and open an issue to share or request an example that isn't listed.
 
+* [Fetch and display a list of documents](#fetch-and-display-a-list-of-documents)
 * [Additional connection requirements](#additional-connection-requirements)
 * [Need functionality that isn't supported](#need-functionality-that-isnt-supported)
+
+## Fetch and display a list of documents
+
+We can get all the documents from the database (NB fetching from views isn't yet supported).  Each one arrives as a `\PHPCouchDB\Document` object with top-level properties that represent the values.  If I try it on my shopping list app where every document has an "item" property, then the code looks like this:
+
+```php
+<?php
+
+require "vendor/autoload.php";
+
+$server = new \PHPCouchDB\Server(["url" => "http://localhost:5984"]);
+$my_db = $server->useDb(["name" => "shopping"]);
+
+$docs = $my_db->getAllDocs();
+foreach($docs as $doc) {
+    echo "I am a doc, with item value: " . $doc->item . "\n";
+}
+```
+
+I get output like this:
+
+```
+I am a doc, with item value: milk
+I am a doc, with item value: bread
+I am a doc, with item value: eggs
+```
 
 ## Additional Connection Requirements
 
