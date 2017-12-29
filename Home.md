@@ -40,6 +40,8 @@ $updated_doc = $doc->update();
 $updated_doc->delete();
 ```
 
+More in the [[Examples]] section.
+
 ## Support
 
 If you have questions or feature requests, or notice a bug, please file an issue on the GitHub project https://github.com/ibm-watson-data-lab/php-couchdb/issues.  We're always happy to hear from you!
