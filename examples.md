@@ -8,7 +8,7 @@ This is the place to come for more-than-API-docs.  Check out the various section
 
 ## Fetch and display a list of documents
 
-We can get all the documents from the database (NB fetching from views isn't yet supported).  Each one arrives as a `\PHPCouchDB\Document` object with top-level properties that represent the values.  If I try it on my shopping list app where every document has an "item" property, then the code looks like this:
+We can get all the documents from the database.  Each one arrives as a `\PHPCouchDB\Document` object with top-level properties that represent the values.  If I try it on my shopping list app where every document has an "item" property, then the code looks like this:
 
 ```php
 <?php
